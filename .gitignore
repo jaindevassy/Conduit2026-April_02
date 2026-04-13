@@ -1,0 +1,19 @@
+node_modules/
+dist/
+
+# Playwright auth state — never commit credentials
+.auth/user.json
+
+# Test artifacts
+test-results/
+allure-results/
+allure-report/
+playwright-report/
+blob-report/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
